@@ -1,0 +1,251 @@
+---
+title: "Replacing the Garden Decking"
+slug: "garden-decking"
+category: "Woodwork"
+image: "/images/woodwork/deck/finished.jpg"
+description: "Replacing a rotten garden deck with second-hand Red Balau hardwood."
+---
+
+
+
+    <div class="project-hero">
+        <figure>
+            <img src="/images/woodwork/deck/finished.jpg" alt="Finished Red Balau hardwood deck" loading="lazy">
+            <figcaption>The finished Red Balau hardwood deck &amp; homemade picnic bench.</figcaption>
+        </figure>
+    </div>
+
+    <p>
+        Quite a time-consuming job this one. The decking in my garden was quite old, and
+        badly in need of replacing (all of the bearers were rotted away).
+    </p>
+
+    <p>
+        Despite using second-hand materials where I could, this isn't an environmentally friendly project. The greener option would have been not to build a deck at all, 
+        but I spend a lot of time in the garden and without it, this area would basically be a dry weed pit. Anyway...
+    </p>
+
+    <p>
+        When ripping it out I could see the old deck was built on compacted sharp sand and the bearers sitting on top of a thick Damp Proof Membrane (DPM) which I suspect was used to suppress the weeds. 
+        Because DPM is 100% waterproof, the timber joists would have been left in pools of water causing the timber to rot over time.
+    </p>
+
+    <h2>The old deck</h2>
+
+    <div class="project-gallery">
+        <figure>
+            <img src="/images/woodwork/deck/olddeck1.jpg" alt="Original garden deck" loading="lazy">
+            <figcaption>The old deck.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="/images/woodwork/deck/oldeck2.jpg" alt="Rotten old deck frame" loading="lazy">
+            <figcaption>Out with the old.</figcaption>
+        </figure>
+    </div>
+
+    <h2>The new frame</h2>
+
+    <p>
+        I originally had enough C24 frame timber delivered to accommodate 110mm wide softwood decking boards that would easily sit on 400mm joist centres. However,
+        my wife found some Red Balau hardwood deck boards on FB Marketplace which we went with instead. The problem with that is that the hardwood boards were only 
+        19mm thick by 76mm wide. To support them properly I decided to drop the joists to 200mm centres — effectively doubling the internal frame material.
+    </p>
+
+    <h2>Pick your battles</h2>
+
+    <p>
+        I decided that it would be better to get a landscaper in to level out the sand base properly as I was thinking of laying the joists back on the floor but this time
+        on a water-permeable weed membrane. An ask on FB and a local landscaper came over to provide a quote. They suggested it would be better to raise the frame off the floor
+        (as is the usual way apparently). They provided all of the extra material and built the frame up on legs. The lads worked fast - they were done in about 3 hours. Check them out on Facebook. Highly recommended! 
+    </p>
+
+    <h2>Materials used</h2>
+
+    <ul>
+        <li><strong>C24 pressure-treated timber 47 × 100 mm</strong> (2x4 in old money)</li>
+        <li><strong>Decking tape</strong> (protects top of joists by blocking water from entering screw holes and rotting the wood)</li>
+        <li><strong>100mm × 100mm rough-sawn posts</strong> (cut to size to level the base)</li>
+        <li><strong>Block pavers</strong> (the 100×100 legs sit on these)</li>
+        <li><strong>200mm wide galvanised mesh-weld</strong> (as the new deck is raised this is to keep rodents from nesting underneath)</li>
+        <li><strong>Clear decking oil</strong> (for treating the cut ends of the C24)</li>
+    </ul>
+
+    <div class="project-gallery">
+        <figure>
+            <img src="/images/woodwork/deck/ground and frame prep.jpg" alt="Deck ground preparation" loading="lazy">
+            <figcaption>Ground and frame preparation.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="/images/woodwork/deck/frame+mem.jpg" alt="Deck membrane" loading="lazy">
+            <figcaption>Completed frame with joists and noggins.</figcaption>
+        </figure>
+    </div>
+
+    <p>
+        I used five 20m rolls of 50mm UltraTape joist tape across the frame. It protects the tops of the joists from water, particularly the exposed sections between the deck boards where rain can sit. 
+        It also seals around the screw fixings and has a very strong adhesive, so once it’s down, it stays put. 
+    </p>
+
+    <figure>
+        <img src="/images/woodwork/deck/tapedjoist.jpg" alt="Deck taped joists" loading="lazy">
+        <figcaption>Joist tape applied to frame.</figcaption>
+    </figure>
+
+    <h2>...A side quest</h2>
+
+    <p>
+        The fence at the back of the decking was propped up on old bits of wood, fire bricks and all sorts of other crap. The new neighbours have a couple of doggies that 
+        were hell-bent on trying to dig their way through. So while I was at it, and having recently dug up a load of old bricks from the garden, I thought I'd put 'em to use...
+    </p>
+
+    <div class="project-gallery">
+        <figure>
+            <img src="/images/woodwork/deck/3to1.jpg" alt="Makeshift gravel board footing mix" loading="lazy">
+            <figcaption>3:1 sand-cement for the footing.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="/images/woodwork/deck/sidequest.jpg" alt="Footing poured" loading="lazy">
+            <figcaption>Overkill footing.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="/images/woodwork/deck/sidequest2.jpg" alt="Bricks laid as gravel board" loading="lazy">
+            <figcaption>Good use of some old bricks.</figcaption>
+        </figure>
+    </div>
+
+    <h2>Laying the hardwood</h2>
+
+    <p>
+        I wouldn't normally buy tropical hardwood for something as trivial as a garden deck. Had these boards not come up second-hand I wouldn't have used them here. 
+        As they'd already been bought for another project and were being sold on I was happy to give the timber a long-term use.
+        With a properly built frame and some annual maintenance, there's no reason this deck shouldn't last 30+ years.
+    </p>
+
+    <p>
+        It is well worth spending time getting the first board square to the frame as subsequent boards will be positioned relative to the first.
+    </p>
+
+    <figure>
+        <img src="/images/woodwork/deck/firstboard.jpg" alt="Laying first deck board" loading="lazy">
+        <figcaption>Laying first few boards using a home-made jig (see jigs &amp; fixtures below).</figcaption>
+    </figure>
+
+    <figure>
+        <img src="/images/woodwork/deck/oldfaithful.jpg" alt="tea break" loading="lazy">
+        <figcaption>Me and old faithful taking a break from all that ruddy drilling and countersinking.</figcaption>
+    </figure>
+
+    <p>
+        Red Balau is extremely dense; it has a Janka (hardness) rating anywhere between ~1,560 – 1,600 lbf (7,120 N) — roughly twice as hard as English Oak.
+        Some useful info here: <a href="https://8billiontrees.com/trees/wood-hardness-scale/" target="_blank" rel="noopener noreferrer">Janka Wood Hardness Scale</a>
+    </p>
+
+    <p>
+        Because of the timber's hardness, each screw hole (22 per 4-metre board × 40 boards!) needed to be pilot drilled and countersunk to stop material splits (especially at the ends of each board).
+    </p>
+
+    <p>
+        The overkill 200mm joist centres proved to be very useful as most of these long boards (originally 4.6m long) were either twisted, cupped or both. Being able
+        to cramp each board up to a 6mm spacer pulled them straight again.
+    </p>
+
+    <h2>Which side up?</h2>
+
+    <p>
+        These boards have a smooth side and a grooved (reeded) side. Smooth side up is recommended as it makes the boards easier to clean.
+        More importantly, dirt and debris do not accumulate (as they would reeded side up), which reduces slippery algae growth. 
+    </p>
+
+    <p>
+        The biggest benefit of having the reeded side facing down is providing airflow between the boards and joists. As my decking sits under a massive wild
+        plum tree, I chose smooth side up.
+    </p>
+
+    <figure>
+        <img src="/images/woodwork/deck/faces.jpg" alt="Reeded and flat surfaces of decking boards" loading="lazy">
+        <figcaption>Reeded and planed face comparison.</figcaption>
+    </figure>
+
+    <h2>Jigs and fixtures</h2>
+
+    <p>
+        As the boards were not straight over their 4.6m length, I could not lay them out and snap a chalk line to line the screws up. In the end,
+        I came up with a drilling jig to be positioned on top of the decking boards: the jig used two pins (oval brad nails) hammered through a Balau offcut about 20mm from each edge of the offcut. Three
+        aluminium legs were then attached. The outermost legs locate on the front edge of the board to be fixed, whilst the centre leg locates along the side of
+        the joist. Incidentally, each board was secured along its length to every other joist.
+    </p>
+
+    <p>
+        Once all three legs are located squarely, it was just a matter of pressing the jig downwards which left two witness marks
+        (left by the brad nails) in the decking board. This ensured every pilot hole (and screw) was consistently positioned. It worked really well.
+    </p>
+
+    <figure>
+        <img src="/images/woodwork/deck/jigpoke.jpg" alt="Screw alignment jig in use" loading="lazy">
+        <figcaption>Screw-positioning jig.</figcaption>
+    </figure>
+
+    <p>
+        It was well worth experimenting with this jig — 880 shiny stainless steel screws not aligned neatly would look awful! 
+    </p>
+
+    <figure>
+        <img src="/images/woodwork/deck/lineup.jpg" alt="Neatly aligned stainless screws on deck board" loading="lazy">
+        <figcaption>Neatly aligned fasteners: I used No.2 square/Robertson drive screws.</figcaption>
+    </figure>
+
+    <h2>Finishing</h2>
+
+    <p>
+        Once all the boards were fixed, the edges were trimmed flush with a circular saw
+        and the freshly cut end grain was sealed with Osmo wax. 
+    </p>
+
+    <div class="project-gallery">
+        <figure>
+            <img src="/images/woodwork/deck/crispedge.jpg" alt="Trimming hardwood deck with circular saw" loading="lazy">
+            <figcaption>Trimming the boards flush.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="/images/woodwork/deck/osmo.jpg" alt="Sealing hardwood end grain with Osmo oil" loading="lazy">
+            <figcaption>I used Osmo Decking-Oil 006 Bangkirai as the final stain for the boards. If left untreated, Red Balau will eventually turn silvery grey, so I plan to give it a fresh coat annually.</figcaption>
+        </figure>
+    </div>
+
+    <h2>Final steps</h2>
+
+    <p>
+        Before fitting the fascia boards I needed to add the mesh-weld around the perimeter of the deck to stop rodents building nests. 100mm of the total 200mm width
+        was dug into the soil to stop anything tunnelling, and all of this mess was hidden behind wide Balau fascia boards as shown below:
+    </p>
+
+    <div class="project-gallery">
+        <figure>
+            <img src="/images/woodwork/deck/meshweld.jpg" alt="Mesh weld rodent barrier installed around base" loading="lazy">
+            <figcaption>Mesh-weld fixed before fascia boards.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="/images/woodwork/deck/facia.jpg" alt="Fascia boards fitted with scarph joints" loading="lazy">
+            <figcaption>I think scarph joints look neater than butt joints here.</figcaption>
+        </figure>
+    </div>
+
+    <h2>PS!</h2>
+
+    <p>
+        When cutting woven polypropylene weed membrane, using a Stanley knife caused the cut edges to become ragged and then shed long plastic filaments. 
+        There were a lot blowing around the garden and I noticed one strand got wrapped around a pigeon’s foot that was scratching around on the floor. Fortunately, when the bird waded into the bird bath, the strand floated free.
+        I found trimming it with sharp scissors worked best, whilst removing loose strands (and binning them). It's also worth folding and/or burying the cut edges rather than leaving them exposed.
+    </p>
+
+    <figure>
+        <img src="/images/woodwork/deck/strand.jpg" alt="Plastic filament thread shed from membrane edge" loading="lazy">
+        <figcaption>Loose plastic filament (shed from trimmed membrane).</figcaption>
+    </figure>
+

@@ -1,0 +1,48 @@
+---
+title: "Making a garden gate"
+slug: "garden-gate"
+category: "Woodwork"
+image: "/images/woodwork/gate/gate_10.jpg"
+description: "Making a timber garden gate using traditional lap joints."
+---
+
+
+
+        <p>
+            I made this gate about eight years ago. I constructed the frame using lap joints
+            and floating tongue-and-groove boards routed into the stiles and centre support.
+            The floating boards allow for expansion and contraction. Although it was made from
+            pressure-treated timber, I finished it with Sikkens Cetol 7 woodstain.
+        </p>
+
+        <p>
+            Tip learned the hard way: modern pressure-treated timber usually contains copper-based preservatives.
+            Copper + moisture + steel screws = electrochemical corrosion.
+            Bright zinc and cheap plated screws are a no-no. Hot-dip galvanised or stainless are better.
+        </p>
+
+        <div class="project-gallery">
+            <figure><img src="/images/woodwork/gate/gate_01.jpg" alt="Old gate before replacement" loading="lazy"><figcaption>Out with the old.</figcaption></figure>
+            <figure><img src="/images/woodwork/gate/gate_02.jpg" alt="Chop saw cutting timber" loading="lazy"><figcaption>Chop-chop!</figcaption></figure>
+            <figure><img src="/images/woodwork/gate/gate_03.jpg" alt="Wood waste offcuts" loading="lazy"><figcaption>I recruited my daughter to bash these out.</figcaption></figure>
+            <figure><img src="/images/woodwork/gate/gate_04.jpg" alt="Finished timber stile" loading="lazy"><figcaption>Half and cross-lap joints ready for glue-up.</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/woodwork/gate/gate_05.jpg" alt="Half-lap joint close-up" loading="lazy"><figcaption>The first finished half-lap joint.</figcaption></figure>
+            <figure><img src="/images/woodwork/gate/gate_06.jpg" alt="Dry fitted gate frame" loading="lazy"><figcaption>Dry fitting the frame to check for squareness.</figcaption></figure>
+            <figure><img src="/images/woodwork/gate/gate_07.jpg" alt="Routing rebate joints" loading="lazy"><figcaption>Some reprobate cutting rebate joints.</figcaption></figure>
+            <figure><img src="/images/woodwork/gate/gate_08.jpg" alt="Assembled gate" loading="lazy"><figcaption>One more stile to fix.</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/woodwork/gate/gate_09.jpg" alt="Completed gate reverse view" loading="lazy"><figcaption>Three hook-and-band hinges. This thing is heavy.</figcaption></figure>
+            <figure><img src="/images/woodwork/gate/gate_10.jpg" alt="Completed gate front view" loading="lazy"><figcaption>View from the front.</figcaption></figure>
+            <figure><img src="/images/woodwork/gate/gate_11.jpg" alt="Gate lock and latch" loading="lazy"><figcaption>Last job was the lock and latch. RIP cheap screws.</figcaption></figure>
+        </div>
+
+
+    
+  
+
+     

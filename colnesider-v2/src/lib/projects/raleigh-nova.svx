@@ -1,0 +1,111 @@
+---
+title: "Raleigh Nova Bicycle"
+slug: "raleigh-nova"
+category: "Restoration"
+image: "/images/Projects/raliegh1.jpg"
+description: "Rescuing a 1979 Raleigh Nova bicycle from the skip."
+---
+
+
+
+        <figure class="project-hero">
+            <img src="/images/Projects/raliegh1.jpg" alt="1970s Raleigh Nova step-through bicycle" loading="lazy">
+        </figure>
+
+        <p>
+            Saved from the re-cycling bin (groan)
+            <strong>a Raleigh Nova from 1979.</strong>
+        </p>
+
+        <h2>One man’s rubbish…</h2>
+
+        <p>
+            Despite its dilapidated state, I immediately loved the utility of it:
+            an original rear cycle rack, proper mudguards front <em>and</em> back
+            (with a built-in rear reflector no less), a full chain guard
+            (complete with tetanus-inducing razor-sharp edges), and a
+            <strong>Sturmey-Archer three-speed hub</strong>.
+        </p>
+
+        <p>
+            After handing the skip owner a few shekels (ten of ’em, to be exact),
+            I dragged it out. He was kind enough to let me keep <em>all</em> of the
+            shit that came out with it: grass clippings, straw, wet and rotten
+            Mary-Rose-ish waney-edge fence panel wood firmly jammed in the rear spokes.
+            Anyway, I tossed it in the boot on top of the weekly food shopping and drove it home,
+            already wondering how I was going to explain <em>this one</em> to the wife.
+        </p>
+
+        <h2>Getting it moving again</h2>
+
+        <div class="project-gallery">
+            <figure><img src="/images/Projects/found0.jpg" alt="Raleigh Nova as found" loading="lazy"><figcaption>As found, complete but neglected</figcaption></figure>
+            <figure><img src="/images/Projects/saddle.jpg" alt="Old plastic seat" loading="lazy"><figcaption>Old plastic seat, showing its age</figcaption></figure>
+            <figure><img src="/images/Projects/found2.jpg" alt="Sturmey Archer hub" loading="lazy"><figcaption>Sturmey Archer hub contaminated</figcaption></figure>
+            <figure><img src="/images/Projects/rear.jpg" alt="Rear carrier and mudguards" loading="lazy"><figcaption>Original carrier and mudguards</figcaption></figure>
+        </div>
+
+        <p><strong><em>To make this old speed machine go again required a bit of effort:</em></strong></p>
+
+        <ul>
+            <li>Freeing off a completely seized drivetrain</li>
+            <li>Salvaging and truing the original wheels</li>
+            <li>New chainring bearings</li>
+            <li>New crown bearings</li>
+            <li>New cotter pins (40+ years of galvanic corrosion)</li>
+            <li>New front wheel axle and bearings</li>
+            <li>Stripping, cleaning and re-greasing the Sturmey-Archer hub</li>
+            <li>New tyres and inner tubes throughout</li>
+            <li>The original white saddle had to go</li>
+            <li>New brake and gear cables</li>
+            <li>A new chain</li>
+        </ul>
+
+        <h2>Repair work</h2>
+
+        <div class="project-gallery">
+            <figure><img src="/images/Projects/cotter.jpg" alt="Cotter pin removal" loading="lazy"><figcaption>50 years of corrosion = heat and violence!</figcaption></figure>
+            <figure><img src="/images/Projects/bbrackspin.jpg" alt="Bottom bracket" loading="lazy"><figcaption>Bottom bracket, old grease dried out and bearings needed replacing</figcaption></figure>
+            <figure><img src="/images/Projects/dog.jpg" alt="Dog quality control" loading="lazy"><figcaption>Quality control on new bottom bearings!</figcaption></figure>
+            <figure><img src="/images/Projects/buckle.jpg" alt="Wheel truing" loading="lazy"><figcaption>Both wheels were buckled. Green tape indicates loose spokes needing tightening</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/Projects/tyrestoobs.jpg" alt="Old tyres" loading="lazy"><figcaption>No saving these</figcaption></figure>
+            <figure><img src="/images/Projects/frontbring.jpg" alt="Front wheel bearings" loading="lazy"><figcaption>New bearings and grease for the front wheel</figcaption></figure>
+            <figure><img src="/images/Projects/cleanedhub.jpg" alt="Cleaned hub" loading="lazy"><figcaption>Cleaned hub and flushed with light sewing machine oil</figcaption></figure>
+            <figure><img src="/images/Projects/newchain.jpg" alt="New chain" loading="lazy"><figcaption>New chain fitted, the old one was too stretched</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/Projects/headset.jpg" alt="Headset service" loading="lazy"><figcaption>Handlebars were grinding when turned due to degraded grease</figcaption></figure>
+            <figure><img src="/images/Projects/select.jpg" alt="Selector chain" loading="lazy"><figcaption>New gear cable for selector chain</figcaption></figure>
+            <figure><img src="/images/Projects/trigger.jpg" alt="Trigger shifter" loading="lazy"><figcaption>Second-hand trigger from eBay (£7)</figcaption></figure>
+            <figure><img src="/images/Projects/recable.jpg" alt="Recabling" loading="lazy"><figcaption>New brake and gear cable, I saved the outer cable housing</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/Projects/cat79.jpg" alt="1979 catalogue listing" loading="lazy"><figcaption>1979 catalogue listing, glade green and those tan slacks!</figcaption></figure>
+            <figure><img src="/images/Projects/invoice.jpg" alt="1979 invoice" loading="lazy"><figcaption>£61.77 excl. VAT or £66.50 with VAT, looks like VAT was about 8% in ’79</figcaption></figure>
+        </div>
+
+        <div class="photo-single">
+            <figure>
+                <img src="/images/Projects/hub.png" alt="Sturmey-Archer hub internals" loading="lazy">
+                <figcaption>Sturmey-Archer hub stripped for inspection</figcaption>
+            </figure>
+
+            <p class="photo-description">
+                This old hub could have a page of its own. It is a Sturmey-Archer AW three-speed epicyclic (planetary) hub.
+                The design dates back to the early 1900s. Mine is date-stamped “04 74”, meaning April 1974.
+                It runs in an oil bath, which is why they wear so slowly. A clean and fresh oil was all it needed.
+            </p>
+        </div>
+
+        <p style="text-align: center; font-size: 10px;">
+            Catalogue, price list and hub schematic courtesy of
+            <a href="https://www.icenicam.org.uk/library/Raleigh/Cycles_catalogue_1977-08.pdf" target="_blank" rel="noopener">icenicam.org</a>.
+        </p>
+
+
+   

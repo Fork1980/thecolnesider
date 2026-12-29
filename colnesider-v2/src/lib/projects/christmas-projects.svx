@@ -1,0 +1,26 @@
+---
+title: "Christmas projects"
+slug: "christmas-projects"
+category: "Woodwork"
+image: "/images/woodwork/christmas/full_sleigh.jpg"
+description: "Wooden reindeer, sleighs, elves and other seasonal creations."
+---
+
+
+
+        <p>
+            Small seasonal decorations and gifts. I’m working on my own designs,
+            possibly to sell for a few pennies if they’re good enough.
+            The examples below are bandsaw reindeer, sleighs and elves that I made from plans by Nick Engler.
+            His plans are available from
+            <a href="https://www.workshopcompanion.com" target="_blank" rel="noopener">workshopcompanion.com</a>.
+        </p>
+
+        <div class="project-gallery">
+            <figure><img src="/images/woodwork/christmas/full_sleigh.jpg" alt="Wooden sleigh decoration" loading="lazy"><figcaption>Can you name all twelve? Dasher, Vixen… Rudolph.</figcaption></figure>
+            <figure><img src="/images/woodwork/christmas/elves.jpg" alt="Wooden elves" loading="lazy"><figcaption>Workshop critics group, checking the quality of the brew.</figcaption></figure>
+        </div>
+
+
+   
+    

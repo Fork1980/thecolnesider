@@ -1,0 +1,46 @@
+---
+title: "Go-kart build"
+slug: "go-kart"
+category: "Mechanical engineering"
+image: "/images/woodwork/kart/fin1.jpg"
+description: "A homemade plywood go-kart with steering and brakes."
+---
+
+
+
+        <p>
+            Once upon a time, in a land long before my daughter 
+            discovered computer games, she asked for a go-kart.
+            I <em>could</em> have bought something ready-made, but where’s the fun in that?
+            These plans originally came from Bosch Tools.
+        </p>
+
+        <div class="project-gallery">
+            <figure><img src="/images/woodwork/kart/planning1.jpg" alt="Plans" loading="lazy"><figcaption>Plans at the ready.</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/birch2.jpg" alt="Body material" loading="lazy"><figcaption>The body was made with 18mm birch faced plywood.</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/swheel3.jpg" alt="Steering wheel tests" loading="lazy"><figcaption>Three steering wheel tests. A router gave the best result.</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/parts4.jpg" alt="Parts cut" loading="lazy"><figcaption>All components cut in birch ply, the neighbours must have thought I was building an Ark.</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/woodwork/kart/axle5.jpg" alt="Front axle" loading="lazy"><figcaption>Front axle with wheels and central rod attachment.</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/base6.jpg" alt="Kart base" loading="lazy"><figcaption>Base with relief holes cut for steering and brake cabling.</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/semi7.jpg" alt="Frame" loading="lazy"><figcaption>Basic frame with steering column dry fitted.</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/steercol8.jpg" alt="Steering column" loading="lazy"><figcaption>Steering column close up.</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/woodwork/kart/brake.jpg" alt="Brake blocks" loading="lazy"><figcaption>Brake blocks.</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/acle.jpg" alt="Underside of kart" loading="lazy"><figcaption>Underside with blue acrylic glider layer to reduce steering effort.</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/link11.jpg" alt="Cables" loading="lazy"><figcaption>Steering and brake cables. Slack/stretch can be taken out with turnbuckles.</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/seat9.jpg" alt="Seat" loading="lazy"><figcaption>Small seat for the driver.</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/woodwork/kart/fin1.jpg" alt="Finished kart side view" loading="lazy"><figcaption>Finished kart, painted white (no pink paint in stock...alas!)</figcaption></figure>
+            <figure><img src="/images/woodwork/kart/fin2.jpg" alt="Finished kart interior" loading="lazy"><figcaption>Daughter was in charge of the stickers -must've been around Halloween time?.</figcaption></figure>
+        </div>
+
+
+
+    

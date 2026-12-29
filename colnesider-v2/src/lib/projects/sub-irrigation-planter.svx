@@ -1,0 +1,66 @@
+---
+title: "Sub-Irrigation Planter (SIP)"
+slug: "sub-irrigation-planter"
+category: "Garden engineering"
+image: "/images/Projects/fin.jpg"
+description: "Making self-watering garden planters with built-in reservoirs."
+---
+
+
+
+        <figure style="max-width: 520px; margin: 1.5rem auto;">
+            <img src="/images/Projects/fin.jpg" alt="Finished SIP planter in use" loading="lazy">
+            <figcaption>Finished planter in use.</figcaption>
+        </figure>
+
+        <p>
+            A sub-irrigation planter (SIP) is a simple container with a water reservoir beneath the soil.
+            Moisture wicks up through the soil from below, reducing evaporation, especially during summer.
+        </p>
+
+        <p>
+            I’ve added a simple calculator at the end of this section.
+            Plug in your length, width and height and it’ll estimate compost, reservoir capacity and total weight when wet.
+        </p>
+
+        <p><strong>Worth saying:</strong> once these suckers are loaded, they can get heavy!</p>
+
+        <p><strong>I made these planters using the following materials:</strong></p>
+
+        <ul>
+            <li>Pressure-treated 2×6 (38 × 140 mm) timber</li>
+            <li>Pressure-treated 45 × 45 mm timber battens</li>
+            <li>Polythene sheet liner</li>
+            <li>100 mm perforated drainage pipe</li>
+            <li>Aluminium tubing for the filler pipe</li>
+            <li>6 mm flexible overflow hose</li>
+        </ul>
+
+        <div class="project-gallery">
+            <figure><img src="/images/Projects/Lengths1.jpg" alt="Timber lengths" loading="lazy"><figcaption>2.4 m lengths of 2×6 timber</figcaption></figure>
+            <figure><img src="/images/Projects/Grain_dir2.jpg" alt="End grain" loading="lazy"><figcaption>End grain rotated to reduce warping</figcaption></figure>
+            <figure><img src="/images/Projects/side_spacer2.jpg" alt="Expansion gap" loading="lazy"><figcaption>6 mm expansion gap</figcaption></figure>
+            <figure><img src="/images/Projects/Lengths4.jpg" alt="Internal joists" loading="lazy"><figcaption>Internal joists at ~300 mm centres</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/Projects/frame_raised_base5.jpg" alt="Raised base frame" loading="lazy"><figcaption>Raised base frame</figcaption></figure>
+            <figure><img src="/images/Projects/lined_large6.jpg" alt="Lined planter" loading="lazy"><figcaption>Planter lined and ready</figcaption></figure>
+            <figure><img src="/images/Projects/resANDfiller7.jpg" alt="Reservoir and filler" loading="lazy"><figcaption>Reservoir and filler tube</figcaption></figure>
+            <figure><img src="/images/Projects/Aluside8.jpg" alt="Aluminium corner protection" loading="lazy"><figcaption>Aluminium corner protection</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/Projects/offcuts_second8.jpg" alt="Offcuts for smaller planter" loading="lazy"><figcaption>Offcuts used for smaller planter</figcaption></figure>
+            <figure><img src="/images/Projects/both_complete9.jpg" alt="Both planters assembled" loading="lazy"><figcaption>Both planters assembled</figcaption></figure>
+            <figure><img src="/images/Projects/Lengths11.jpg" alt="Overflow pipe detail" loading="lazy"><figcaption>Overflow pipe detail</figcaption></figure>
+            <figure><img src="/images/Projects/soilpipes10.jpg" alt="Perforated pipe" loading="lazy"><figcaption>Remaining perforated pipe</figcaption></figure>
+        </div>
+
+        <div class="project-gallery">
+            <figure><img src="/images/Projects/lengths12.jpg" alt="Finished container" loading="lazy"><figcaption>Finished container</figcaption></figure>
+        </div>
+
+        
+
+    

@@ -19,13 +19,14 @@
 
 <header>
     <div class="header-inner">
-        <h1>THE COLNESIDER</h1>
+        <h1>THE COLNESIDER<sup>2.0</sup></h1>
 
         <nav aria-label="Main navigation">
             <a href="/">Home</a>
             <a href="/workshop">Workshop</a>
             <a href="/blog">Blog</a>
             <a href="/guestbook">Guestbook</a>
+            <a href="/about">About</a>
         </nav>
     </div>
 </header>
