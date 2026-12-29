@@ -1,0 +1,23 @@
+---
+title: "Results!"
+date: "2026-07-20"
+category: "University"
+tags: ["degree","results"]
+location: "the kitchen table"
+---
+
+This term I studied two modules: **Object-Oriented Programming (Java)** and **UX & Interaction Design**. Both finished with a three-hour timed exam.
+
+I knew the Java exam was always going to be the bigger challenge, and it certainly was. Fortunately, my UX coursework marks over the year — **77%, 97%, 89% and 99%** — gave me a healthy cushion if the exam turned into a disaster.
+
+As it happened, both exams were much tougher than I expected. I did not manage to finish every question on either paper, but I did enough to secure solid passes in both modules.
+
+For some reason, I was absolutely racked with anxiety while waiting for the results. The thought of having to resit both exams in September, just as my final two modules were starting, played on my mind far more than it probably should have.
+
+Unfortunately, the Open University also suffered technical problems on results day. Ironically, they were exactly the sort of issues we had covered in the Systems Planning module.
+
+As I understand it, the results portal still relies on legacy on-premises infrastructure rather than cloud-based auto-scaling. Whatever the exact cause, it clearly could not cope with the surge in demand, leaving many students, myself included, locked out by **502** and **504 Gateway Error** messages for hours.
+
+One positive to come out of the experience was a much better appreciation of what students at school must feel while waiting for exam results. Even knowing I had probably done enough to scrape through on both papers, the uncertainty was exhausting.
+
+...really need to start planning my capstone project.

@@ -1,0 +1,11 @@
+---
+title: "Barcode System Rebuild"
+date: "2026-04-12"
+category: "Workshop"
+tags: ["barcode","software","safety"]
+location: "the workshop"
+---
+
+Started thinking properly about improving the workshop barcode machine-safety audit system I implemented a few years ago.
+
+I think it needs to be made into an app.

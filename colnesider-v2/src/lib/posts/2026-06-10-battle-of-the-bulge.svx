@@ -1,0 +1,11 @@
+---
+title: "Battle of the Bulge!"
+date: "2026-06-10"
+category: "Technology"
+tags: ["calculator","fitness"]
+location: "the kitchen table"
+---
+
+Just finished refining my homemade fat-shaming tracker and body-fat calculator.
+
+Any excuse not to do any actual exercise — but I do get to play around with skinfold calipers!

@@ -1,0 +1,15 @@
+---
+title: "Solar-Powered Websites"
+date: "2026-06-24"
+category: "Technology"
+tags: ["solar","websites"]
+location: "the kitchen table"
+---
+
+Discovered Low-tech Magazine today. Fascinating idea.
+
+Beyond being full of interesting articles about older technology, the website is served from a solar-powered server.
+
+I already have a Raspberry Pi... I wonder...
+
+[Low-tech Magazine](https://solar.lowtechmagazine.com/)

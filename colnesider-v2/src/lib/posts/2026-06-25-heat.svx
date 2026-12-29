@@ -1,0 +1,13 @@
+---
+title: "Heat"
+date: "2026-06-25"
+category: "General"
+tags: ["weather","heat"]
+location: "the kitchen table"
+---
+
+01:45. Too hot to sleep.
+
+Today is forecast to reach 27°C, with 37°C expected on Friday. Apparently, a “tropical night” is one where the temperature remains at or above 20°C overnight.
+
+Could do with a bit of global cooling!
