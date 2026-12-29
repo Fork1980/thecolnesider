@@ -1,0 +1,47 @@
+/* Main Colnesider colours */
+
+:root {
+    --background: #f4f1eb;
+    --charcoal: #101518;
+    --text: #222222;
+    --light-text: #f5f5f2;
+    --link: #2f4f4f;
+    --divider: #c9c1b4;
+    --accent: #444444;
+}
+
+/* Keep the sizing consistent */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* General look of the site */
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.65;
+
+    /* Keep the footer at the bottom on short pages */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Links */
+
+a {
+    color: var(--link);
+}
+
+/* Keep images within the page */
+
+img {
+    max-width: 100%;
+    height: auto;
+}

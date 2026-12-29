@@ -1,8 +1,15 @@
 <script lang="ts">
+    import '../app.css';
     import favicon from '#lib/assets/favicon.svg';
     import type { LayoutProps } from './$types';
 
+    // my first Svelte component!
+    import SiteAge from '#lib/components/SiteAge.svelte';
+
     let { children }: LayoutProps = $props();
+
+    // Controls whether my privacy text is shown
+    let showPrivacy = $state(false);
 </script>
 
 <svelte:head>
@@ -11,15 +18,16 @@
 </svelte:head>
 
 <header>
-    <h1>The Colnesider.com</h1>
-    <p>Newland's small corner of the web!</p>
+    <div class="header-inner">
+        <h1>THE COLNESIDER</h1>
 
-    <nav aria-label="Main navigation">
-        <a href="/">Home</a>
-        <a href="/blog">Blog</a>
-        <a href="/workshop">Workshop</a>
-        <a href="/guestbook">Guestbook</a>
-    </nav>
+        <nav aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/workshop">Workshop</a>
+            <a href="/blog">Blog</a>
+            <a href="/guestbook">Guestbook</a>
+        </nav>
+    </div>
 </header>
 
 <main>
@@ -27,5 +35,118 @@
 </main>
 
 <footer>
-    <p>The Colnesider &copy; {new Date().getFullYear()}</p>
+    {#if showPrivacy}
+        <p class="privacy-text">
+            Nice to know 👍 This is a simple static website — no database,
+            no backend systems of its own and no visitor tracking.
+            Guest book messages are voluntary and handled via Formspree.
+        </p>
+    {/if}
+
+    <div class="footer-inner">
+        <p>
+            &copy; Paul Newland {new Date().getFullYear()} ·
+            <button
+                class="privacy-button"
+                aria-expanded={showPrivacy}
+                onclick={() => showPrivacy = !showPrivacy}
+            >
+                Privacy
+            </button>
+        </p>
+
+        <SiteAge />
+    </div>
 </footer>
+
+<style>
+    /* Newlands charcoal header */
+
+    header {
+        background-color: var(--charcoal);
+        color: var(--light-text);
+    }
+
+    .header-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 1rem 1.5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 1.1rem;
+        letter-spacing: 1px;
+    }
+
+    /* Main navigation */
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.2rem;
+    }
+
+    nav a {
+        color: var(--light-text);
+        text-decoration: none;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    /* Keep the main content in a readable column */
+
+    main {
+        max-width: 720px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 1rem 1.25rem;
+        flex: 1;
+    }
+
+    /* Newlands charcoal footer */
+
+footer {
+    background-color: var(--charcoal);
+    color: var(--light-text);
+    font-size: 0.85rem;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.footer-inner p {
+    margin: 0;
+}
+    /* Privacy disclaimer */
+
+    .privacy-button {
+        background: none;
+        border: none;
+        padding: 0;
+        font: inherit;
+        color: inherit;
+        text-decoration: underline;
+        cursor: pointer;
+    }
+
+    .privacy-text {
+        max-width: 65ch;
+        margin: 0 auto 1rem;
+    }
+</style>
