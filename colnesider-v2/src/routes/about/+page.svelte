@@ -146,9 +146,8 @@
 <p>
     I still remember excitedly cycling home with Windows 95
     (in no way influenced by certain executives sweating
-    profusely and dancing around on stage in ill-fitting polo shirts)
-    and Encarta 95. That Encarta introduction —
-    <em>if you know, you know.</em>
+    profusely and dancing around on stage in ill-fitting polo shirts).
+    
 </p>
 
 <p>
