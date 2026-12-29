@@ -1,7 +1,7 @@
 ---
 title: "Go-kart build"
 slug: "go-kart"
-category: "Mechanical engineering"
+category: "Mechanical"
 image: "/images/woodwork/kart/fin1.jpg"
 description: "A homemade plywood go-kart with steering and brakes."
 ---

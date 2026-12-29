@@ -1,7 +1,7 @@
 ---
 title: "Sub-Irrigation Planter (SIP)"
 slug: "sub-irrigation-planter"
-category: "Garden engineering"
+category: "Garden"
 image: "/images/Projects/fin.jpg"
 description: "Making self-watering garden planters with built-in reservoirs."
 ---
