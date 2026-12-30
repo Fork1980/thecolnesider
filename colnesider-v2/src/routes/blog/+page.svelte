@@ -1,3 +1,4 @@
+
 <script lang="ts">
     import type { Component } from 'svelte';
     import WillieJoe from '#lib/components/WillieJoe.svelte';
@@ -113,7 +114,7 @@
 
 <h2>Blog</h2>
 
-<p>My alternative to a certain 'whats on your mind' prompt!</p>
+<p>My alternative to a certain 'what's on your mind' prompt!</p>
 
 <section class="blog-controls" aria-label="Blog filters">
 
@@ -175,19 +176,31 @@
     </div>
 </section>
 
+<p class="blog-hint">Click on a blog entry to open or close it.</p>
+
+<!-- Keep my entries closed until somebody wants to read them -->
+
 {#each filteredPosts as post (post.path)}
     <article>
-        <p class="post-date">
-            {formatDate(post.metadata.date)}
-        </p>
+        <details>
+            <summary>
+                <span class="post-date">
+                    {formatDate(post.metadata.date)}
+                </span>
 
-        <h2>{post.metadata.title}</h2>
+                <span class="post-title">
+                    {post.metadata.title}
+                </span>
+            </summary>
 
-        <post.default />
+            <div class="post-content">
+                <post.default />
 
-        <p class="post-location">
-            📍 Posted from {post.metadata.location}
-        </p>
+                <p class="post-location">
+                    📍 Posted from {post.metadata.location}
+                </p>
+            </div>
+        </details>
     </article>
 {:else}
     <p>No matching blog entries found.</p>
@@ -195,6 +208,7 @@
 
 <style>
     /* My blog search and filter controls */
+
     .blog-controls {
         border: 1px solid var(--divider);
         border-radius: 6px;
@@ -273,15 +287,51 @@
         cursor: pointer;
     }
 
-    /* Separate my blog entries */
+    /* A little instruction for my readers */
+
+    .blog-hint {
+        font-size: 0.85rem;
+        font-style: italic;
+        margin-bottom: 1rem;
+    }
+
+    /* Keep my blog entries nice and compact */
+
     article {
         border-top: 1px solid var(--divider);
-        padding: 2rem 0;
+        padding: 0.9rem 0;
+    }
+
+    /* Click the heading to open or close an entry */
+
+    summary {
+        cursor: pointer;
+        padding: 0.4rem 0;
+    }
+
+    /* Make it clear which entry has keyboard focus */
+
+    summary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
     }
 
     .post-date {
-        font-size: 0.92rem;
+        font-size: 0.85rem;
+        font-weight: normal;
+    }
+
+    .post-title {
+        display: block;
+        font-size: 1.25rem;
         font-weight: bold;
+        margin: 0.4rem 0 0 1rem;
+    }
+
+    /* Give the expanded entry a little breathing room */
+
+    .post-content {
+        padding-top: 1rem;
     }
 
     .post-location {
