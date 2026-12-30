@@ -38,9 +38,13 @@
 <footer>
     {#if showPrivacy}
         <p class="privacy-text">
-            Nice to know 👍 This is a simple static website — no database,
-            no backend systems of its own and no visitor tracking.
-            Guest book messages are voluntary and handled via Formspree.
+            Nice to know 👍 the Colnesider is a personal website. I don't use advertising,
+            visitor analytics or tracking tools. The site is hosted by GitHub Pages, which records 
+            IP addresses for security purposes. Guestbook messages are entirely voluntary, 
+            handled via Formspree and aren't published automatically.
+
+
+
         </p>
     {/if}
 
