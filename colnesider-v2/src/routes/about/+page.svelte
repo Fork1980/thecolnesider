@@ -18,13 +18,14 @@
         />
     </figure>
 
-    <p>
-        This site started out as a bit of fun, somewhere to practise my coding
-        and showcase the odd workshop project. It’s also turned into a good
-        way to step away from the not-so-social ‘social media’ platforms
-        like Facebook. It’s mad to think I’ve spent over ten years on there
-        posting and doom-scrolling – I’d hate to think how much time
-        I’ve wasted!
+    <p>This site started out as a bit of fun – somewhere to practise my coding and 
+        showcase the odd workshop project. Now the site is up and running, any projects I feel like documenting will be put here. 
+        I used to put this sort of stuff on Facebook, whilst spending an inordinate amount of time mindlessly scrolling through other stuff. 
+        I’d quite like to make better use of my time in 2027, so I’ve set myself 
+a lttle challenge – no more than 24 hours on social media for the entire year.
+ Apparently, the average person in my age group spends over 300 hours a 
+ year on Facebook and Messenger alone – nearly 13 full days! Anyway, 
+ we’ll see how I get on.
     </p>
 </div>
 
@@ -33,7 +34,7 @@
     of an old maths teacher of mine who took great delight in
     berating his middle-of-the-road students),
     use the calculator below to find out whether you're a
-    <strong>WASTER!</strong> (Of time, that is.)
+    <strong>"WASTER"!</strong> (Of time, that is.)
 </p>
 
 <ScrollCalculator />
