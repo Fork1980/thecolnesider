@@ -1,6 +1,6 @@
 
 <script lang="ts">
-    // Set the starting value to 30 minutes
+    // Starting value in minutes
     let minutes = $state(30);
 
     // Convert minutes into hours
@@ -15,43 +15,67 @@
     let tenYearDays = $derived(yearlyDays * 10);
     let tenYearYears = $derived(tenYearDays / 365);
 
-    // Display time in hours and minutes
-    let dailyTime = $derived(
-        `${Math.floor(minutes / 60)}h ${minutes % 60}m`
-    );
+    // Separate whole hours and remaining minutes
+    let wholeHours = $derived(Math.floor(minutes / 60));
+    let remainingMinutes = $derived(minutes % 60);
 
-    // Calculate percentage of waking hours
-    let wakingPercentage = $derived((hours / 16) * 100);
+    // Calculate percentage of waking life
+    let wakingPercentage = $derived(hours / 16 * 100);
 
     // Calculate time saved by halving scrolling time
     let reclaimedHours = $derived(yearlyHours / 2);
-    let reclaimedWorkingDays = $derived(reclaimedHours / 8);
+    let reclaimedDays = $derived(reclaimedHours / 8);
 
-    // Limit input to between 0 and 480 whole minutes
+    // Check manual input
     function setMinutes(value: number) {
-        minutes = Math.min(480, Math.max(0, Math.round(value)));
+        if (value < 0) {
+            minutes = 0;
+        } else if (value > 480) {
+            minutes = 480;
+        } else {
+            minutes = Math.round(value);
+        }
     }
 
-    // Mr. Stokes' verdict
-    let verdict = $derived(
-        minutes === 0 ? 'OUTSTANDING!' :
-        minutes <= 15 ? 'NOT BAD!' :
-        minutes <= 30 ? 'ROOM FOR IMPROVEMENT!' :
-        minutes < 60 ? 'DETENTION!' :
-        minutes < 120 ? 'WASTER!' :
-        minutes < 240 ? 'ABSOLUTE WASTER!' :
-        'CARD-CARRYING, OCEAN-GOING PROFESSIONAL WASTER!'
-    );
+    // Reset the calculator
+    function resetCalculator() {
+        minutes = 0;
+    }
+
+    // Work out Mr. Stokes' verdict
+    function getVerdict(minutes: number): string {
+        if (minutes === 0) {
+            return 'OUTSTANDING!';
+        } else if (minutes <= 15) {
+            return 'NOT BAD!';
+        } else if (minutes <= 30) {
+            return 'ROOM FOR IMPROVEMENT!';
+        } else if (minutes < 60) {
+            return 'DETENTION!';
+        } else if (minutes < 120) {
+            return 'WASTER!';
+        } else if (minutes < 240) {
+            return 'ABSOLUTE WASTER!';
+        } else {
+            return 'CARD-CARRYING, OCEAN-GOING PROFESSIONAL WASTER!';
+        }
+    }
+
+    // Update the verdict when minutes changes
+    let verdict = $derived(getVerdict(minutes));
 </script>
 
 <section class="calculator">
+
     <h3>The WASTER Calculator</h3>
 
     <label for="scroll-minutes">
         How much time do you spend mindlessly scrolling each day?
     </label>
 
-    <p class="daily-hours">{dailyTime} per day</p>
+    <p class="daily-time">
+        {wholeHours}h {remainingMinutes}m per day
+    </p>
 
     <!-- Slider -->
     <input
@@ -61,7 +85,7 @@
         max="480"
         step="1"
         bind:value={minutes}
-        aria-valuetext={dailyTime}
+        aria-valuetext="{wholeHours} hours and {remainingMinutes} minutes"
     />
 
     <div class="scale" aria-hidden="true">
@@ -72,9 +96,19 @@
         <span>8h</span>
     </div>
 
-    <!-- Manual input -->
-    <div class="precise-input">
-        <label for="exact-minutes">Or enter minutes per day:</label>
+    <!-- Mr. Stokes' verdict -->
+    <div class="verdict">
+        <p>Mr. Stokes' verdict is...</p>
+        <strong>{verdict}</strong>
+    </div>
+
+    <!-- Manual input and reset -->
+    <div class="controls">
+
+        <label for="exact-minutes">
+            Minutes per day:
+        </label>
+
         <input
             id="exact-minutes"
             type="number"
@@ -84,44 +118,51 @@
             value={minutes}
             onchange={(event) => setMinutes(Number(event.currentTarget.value))}
         />
+
+        <button onclick={resetCalculator}>
+            Reset
+        </button>
+
     </div>
 
     <!-- Display the results -->
     <div class="results">
+
         <div>
-            <span>Hours per week</span>
+            Hours per week
             <strong>{weeklyHours.toFixed(1)}</strong>
         </div>
 
         <div>
-            <span>Hours per year</span>
+            Hours per year
             <strong>{yearlyHours.toFixed(0)}</strong>
         </div>
 
         <div>
-            <span>Entire days per year</span>
+            Days per year
             <strong>{yearlyDays.toFixed(1)}</strong>
         </div>
 
         <div>
-            <span>Entire days over 10 years</span>
+            Days over 10 years
             <strong>{tenYearDays.toFixed(1)}</strong>
         </div>
+
     </div>
 
     <p class="small-print">
-        That's the equivalent of
-        <strong>{tenYearYears.toFixed(2)} years</strong>
+        That's <strong>{tenYearYears.toFixed(2)} entire years</strong>
         over the course of a decade!
     </p>
 
     <!-- Percentage of waking life -->
-    <p class="percentage-label">
-        Percentage of your waking life
-    </p>
+    <div class="percentage">
+        <span>Percentage of waking life</span>
+        <strong>{wakingPercentage.toFixed(1)}%</strong>
+    </div>
 
     <div
-        class="progress-track"
+        class="progress-bar"
         role="progressbar"
         aria-label="Percentage of waking life spent scrolling"
         aria-valuenow={wakingPercentage}
@@ -130,77 +171,61 @@
     >
         <div
             class="progress-fill"
-            style:width={`${wakingPercentage}%`}
+            style:width="{wakingPercentage}%"
         ></div>
     </div>
-
-    <p class="percentage">{wakingPercentage.toFixed(1)}%</p>
 
     <p class="small-print">
         Assuming eight hours of sleep per night.
     </p>
 
-    <!-- Display the verdict -->
-    <div class="verdict">
-        <p>Mr. Stokes' verdict is...</p>
-        <strong>{verdict}</strong>
-    </div>
+    <!-- Time saved -->
+    <p class="reclaimed">
+        Halve it and reclaim
+        <strong>{reclaimedHours.toFixed(1)} hours a year</strong>
+        – that's {reclaimedDays.toFixed(1)} eight-hour days!
+    </p>
 
-    <!-- Display potential time savings -->
-    <div class="reclaimed">
-        <h4>What if you halved it?</h4>
-
-        <strong>{reclaimedHours.toFixed(1)} hours</strong>
-
-        <p>
-            That's {reclaimedWorkingDays.toFixed(1)}
-            eight-hour days reclaimed every year.
-        </p>
-    </div>
-
-    <!-- Reset to zero -->
-    <button onclick={() => minutes = 0}>
-        Reset calculator
-    </button>
-
+    <!-- Disclaimer -->
     <p class="disclaimer">
         Please note: time spent browsing The Colnesider
         should not be included in your calculations,
         as this is clearly an outstanding use of your time. :^)
     </p>
+
 </section>
 
 <style>
     /* Calculator container */
     .calculator {
         max-width: 550px;
-        margin: 2rem auto;
-        padding: 1.5rem;
+        margin: 1rem auto;
+        padding: 1rem;
         border: 1px solid var(--divider);
         border-radius: 6px;
+        text-align: center;
+        box-sizing: border-box;
     }
 
     h3 {
-        text-align: center;
-        margin-top: 0;
-        font-size: 1.4rem;
+        margin: 0 0 0.5rem;
+        font-size: 1.3rem;
     }
 
     label {
-        display: block;
-        text-align: center;
+        font-size: 0.9rem;
     }
 
-    .daily-hours {
-        font-size: 1.5rem;
+    .daily-time {
+        font-size: 1.4rem;
         font-weight: bold;
-        text-align: center;
-        margin: 0.75rem 0;
+        margin: 0.4rem 0;
     }
 
-    /* Slider and scale */
+    /* Slider */
     input[type="range"] {
         width: 100%;
+        margin: 0;
         accent-color: var(--charcoal);
         cursor: pointer;
     }
@@ -208,64 +233,91 @@
     .scale {
         display: flex;
         justify-content: space-between;
-        font-size: 0.8rem;
+        font-size: 0.75rem;
         color: var(--accent);
     }
 
-    /* Manual input */
-    .precise-input {
+    /* Verdict box */
+    .verdict {
+        background: var(--charcoal);
+        color: var(--light-text);
+        padding: 0.65rem;
+        margin: 0.6rem 0;
+        border-radius: 4px;
+        min-height: 4rem;
+    }
+
+    .verdict p {
+        font-size: 0.8rem;
+        margin: 0 0 0.25rem;
+    }
+
+    .verdict strong {
+        font-size: 1.15rem;
+    }
+
+    /* Manual input and reset */
+    .controls {
         display: flex;
-        flex-wrap: wrap;
-        align-items: center;
         justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
         gap: 0.5rem;
-        margin-top: 1rem;
-        font-size: 0.85rem;
+        margin: 0.5rem 0;
     }
 
     input[type="number"] {
-        width: 75px;
-        padding: 0.35rem;
+        width: 65px;
+        padding: 0.25rem;
         border: 1px solid var(--divider);
         border-radius: 4px;
-        font: inherit;
-        color: inherit;
         background: transparent;
+        color: inherit;
+        font: inherit;
+    }
+
+    button {
+        padding: 0.3rem 0.7rem;
+        border: 1px solid var(--accent);
+        border-radius: 4px;
+        background: transparent;
+        color: var(--text);
+        font: inherit;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: var(--charcoal);
+        color: var(--light-text);
     }
 
     /* Results grid */
     .results {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-        padding: 1.25rem 0;
-        margin: 1rem 0;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem;
+        padding: 0.6rem 0;
+        margin: 0.5rem 0;
         border-top: 1px solid var(--divider);
         border-bottom: 1px solid var(--divider);
-    }
-
-    .results div {
-        text-align: center;
-    }
-
-    .results span {
-        display: block;
-        font-size: 0.85rem;
+        font-size: 0.8rem;
     }
 
     .results strong {
         display: block;
-        font-size: 1.8rem;
+        font-size: 1.5rem;
     }
 
     /* Percentage bar */
-    .percentage-label {
-        margin-bottom: 0.5rem;
-        text-align: center;
+    .percentage {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.85rem;
+        margin: 0.5rem 0 0.25rem;
     }
 
-    .progress-track {
-        height: 16px;
+    .progress-bar {
+        height: 10px;
         background: var(--divider);
         border-radius: 4px;
         overflow: hidden;
@@ -277,82 +329,37 @@
         transition: width 0.15s ease;
     }
 
-    .percentage {
-        text-align: center;
-        font-weight: bold;
-        font-size: 1.4rem;
-        margin: 0.5rem 0;
-    }
-
+    /* Small print */
     .small-print {
-        font-size: 0.8rem;
-        text-align: center;
-    }
-
-    /* Verdict box */
-    .verdict {
-        margin: 1.25rem 0;
-        padding: 1rem;
-        background: var(--charcoal);
-        color: var(--light-text);
-        text-align: center;
-        border-radius: 4px;
-    }
-
-    .verdict p {
-        margin: 0 0 0.5rem;
-        font-size: 0.85rem;
-    }
-
-    .verdict strong {
-        font-size: 1.4rem;
+        font-size: 0.75rem;
+        margin: 0.35rem 0;
     }
 
     /* Time saved */
     .reclaimed {
-        text-align: center;
-        padding: 1rem 0;
+        font-size: 0.85rem;
+        padding: 0.6rem 0;
+        margin: 0.5rem 0;
+        border-top: 1px solid var(--divider);
         border-bottom: 1px solid var(--divider);
-    }
-
-    .reclaimed h4 {
-        margin: 0 0 0.5rem;
-        font-size: 1.1rem;
-    }
-
-    .reclaimed strong {
-        font-size: 1.8rem;
-    }
-
-    .reclaimed p {
-        font-size: 0.9rem;
-        margin-bottom: 0;
-    }
-
-    /* Reset button */
-    button {
-        display: block;
-        margin: 1rem auto;
-        padding: 0.5rem 1rem;
-        background: transparent;
-        color: var(--text);
-        border: 1px solid var(--accent);
-        border-radius: 4px;
-        font: inherit;
-        cursor: pointer;
-    }
-
-    button:hover {
-        background: var(--charcoal);
-        color: var(--light-text);
     }
 
     /* Disclaimer */
     .disclaimer {
-        font-size: 0.85rem;
+        font-size: 0.75rem;
         font-style: italic;
-        text-align: center;
-        margin-bottom: 0;
+        margin: 0.5rem 0 0;
+    }
+
+    /* Reduce padding on mobile */
+    @media (max-width: 480px) {
+        .calculator {
+            padding: 0.75rem;
+        }
+
+        .verdict strong {
+            font-size: 1.05rem;
+        }
     }
 
     /* Disable animation if reduced motion is preferred */
