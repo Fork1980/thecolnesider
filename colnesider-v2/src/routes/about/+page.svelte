@@ -18,15 +18,31 @@
         />
     </figure>
 
-    <p>This site started out as a bit of fun – somewhere to practise my coding and 
-        showcase the odd workshop project. Now the site is up and running, any projects I feel like documenting will be put here. 
-        I used to put this sort of stuff on Facebook, whilst spending an inordinate amount of time mindlessly scrolling through other stuff. 
-        I’d quite like to make better use of my time in 2027, so I’ve set myself 
-a lttle challenge – no more than 24 hours on social media for the entire year.
- Apparently, the average person in my age group spends over 300 hours a 
- year on Facebook and Messenger alone – nearly 13 full days! Anyway, 
- we’ll see how I get on.
-    </p>
+    <p>
+    This site started out as a bit of fun – somewhere to practise my coding
+    and showcase the odd workshop project. Now the site is up and running,
+    any projects I feel like documenting will be put here.
+</p>
+
+<p>
+    I used to put this sort of stuff on Facebook, whilst spending an
+    inordinate amount of time mindlessly scrolling through other stuff.
+</p>
+
+<p>
+    I’d quite like to make better use of my time in 2027, so I’ve set
+    myself a little challenge – no more than 24 hours on social media
+    for the entire year. Apparently, the average person in my age group
+    spends over 300 hours a year on Facebook and Messenger alone –
+    nearly 13 full days! Anyway, we’ll see how I get on.
+</p>
+
+<p>
+    On the subject of time-wasting (and to borrow a favourite expression
+    of an old maths teacher of mine who took great delight in berating
+    his middle-of-the-road students), use the calculator below to find
+    out whether you're a <strong>"WASTER"!</strong> (Of time, that is.)
+</p>
 </div>
 
 <p>
