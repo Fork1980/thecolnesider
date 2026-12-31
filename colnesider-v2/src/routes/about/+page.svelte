@@ -45,13 +45,6 @@
 </p>
 </div>
 
-<p>
-    On the subject of time-wasting (and to borrow a favourite expression
-    of an old maths teacher of mine who took great delight in
-    berating his middle-of-the-road students),
-    use the calculator below to find out whether you're a
-    <strong>"WASTER"!</strong> (Of time, that is.)
-</p>
 
 <ScrollCalculator />
 
